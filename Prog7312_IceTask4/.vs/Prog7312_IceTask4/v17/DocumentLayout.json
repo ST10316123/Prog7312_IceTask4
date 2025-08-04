@@ -1,0 +1,100 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lab_services_student\\source\\repos\\Prog7312_IceTask4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AFB0063E-55D5-4315-B712-E9334405C627}|Prog7312_IceTask4\\Prog7312_IceTask4.csproj|c:\\users\\lab_services_student\\source\\repos\\prog7312_icetask4\\prog7312_icetask4\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFB0063E-55D5-4315-B712-E9334405C627}|Prog7312_IceTask4\\Prog7312_IceTask4.csproj|solutionrelative:prog7312_icetask4\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFB0063E-55D5-4315-B712-E9334405C627}|Prog7312_IceTask4\\Prog7312_IceTask4.csproj|c:\\users\\lab_services_student\\source\\repos\\prog7312_icetask4\\prog7312_icetask4\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AFB0063E-55D5-4315-B712-E9334405C627}|Prog7312_IceTask4\\Prog7312_IceTask4.csproj|solutionrelative:prog7312_icetask4\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFB0063E-55D5-4315-B712-E9334405C627}|Prog7312_IceTask4\\Prog7312_IceTask4.csproj|c:\\users\\lab_services_student\\source\\repos\\prog7312_icetask4\\prog7312_icetask4\\customdictionary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFB0063E-55D5-4315-B712-E9334405C627}|Prog7312_IceTask4\\Prog7312_IceTask4.csproj|solutionrelative:prog7312_icetask4\\customdictionary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFB0063E-55D5-4315-B712-E9334405C627}|Prog7312_IceTask4\\Prog7312_IceTask4.csproj|c:\\users\\lab_services_student\\source\\repos\\prog7312_icetask4\\prog7312_icetask4\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFB0063E-55D5-4315-B712-E9334405C627}|Prog7312_IceTask4\\Prog7312_IceTask4.csproj|solutionrelative:prog7312_icetask4\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFB0063E-55D5-4315-B712-E9334405C627}|Prog7312_IceTask4\\Prog7312_IceTask4.csproj|c:\\users\\lab_services_student\\source\\repos\\prog7312_icetask4\\prog7312_icetask4\\smartdevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFB0063E-55D5-4315-B712-E9334405C627}|Prog7312_IceTask4\\Prog7312_IceTask4.csproj|solutionrelative:prog7312_icetask4\\smartdevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\Prog7312_IceTask4\\Prog7312_IceTask4\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "Prog7312_IceTask4\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\Prog7312_IceTask4\\Prog7312_IceTask4\\AssemblyInfo.cs",
+              "RelativeToolTip": "Prog7312_IceTask4\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T09:36:46.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomDictionary.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\Prog7312_IceTask4\\Prog7312_IceTask4\\CustomDictionary.cs",
+              "RelativeDocumentMoniker": "Prog7312_IceTask4\\CustomDictionary.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\Prog7312_IceTask4\\Prog7312_IceTask4\\CustomDictionary.cs",
+              "RelativeToolTip": "Prog7312_IceTask4\\CustomDictionary.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T09:24:54.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SmartDevice.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\Prog7312_IceTask4\\Prog7312_IceTask4\\SmartDevice.cs",
+              "RelativeDocumentMoniker": "Prog7312_IceTask4\\SmartDevice.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\Prog7312_IceTask4\\Prog7312_IceTask4\\SmartDevice.cs",
+              "RelativeToolTip": "Prog7312_IceTask4\\SmartDevice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T09:24:25.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\Prog7312_IceTask4\\Prog7312_IceTask4\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Prog7312_IceTask4\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\Prog7312_IceTask4\\Prog7312_IceTask4\\MainWindow.xaml",
+              "RelativeToolTip": "Prog7312_IceTask4\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-04T09:21:49.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\Prog7312_IceTask4\\Prog7312_IceTask4\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Prog7312_IceTask4\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\Prog7312_IceTask4\\Prog7312_IceTask4\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Prog7312_IceTask4\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T09:21:44.121Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
